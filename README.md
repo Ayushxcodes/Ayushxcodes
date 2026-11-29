@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey there, I'm Ayush Pandey 👋
+# Hey there, I'm Ayush Pandey 
 
 ### Full-Stack Developer · IT Associate @ Saturn Consulting Group
 
